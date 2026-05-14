@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+lxml_html_clean
+newspaper3k
+pandas
+pyarrow
+sqlalchemy
+psycopg2-binary
+kafka-python
